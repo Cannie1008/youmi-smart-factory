@@ -207,7 +207,7 @@ else:
 # ⑤ 按模板填写
 try:
     T = load('template_fill')
-    tpl = os.path.join(ROOT, 'assets', '模板', '内置通用_先进级智能工厂申报书模板.docx')
+    tpl = os.path.join(ROOT, 'assets', '内置通用_先进级智能工厂申报书模板.docx')
     pk = T.Pkg(tpl)
     SEC1 = [i for i, p in enumerate(pk.paragraphs(), 1) if T.ptext(p).startswith('介绍企业发展历程')][0]
     spec = os.path.join(tmp, '填写稿.md')

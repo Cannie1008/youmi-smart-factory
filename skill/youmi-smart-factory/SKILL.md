@@ -1,6 +1,20 @@
 ---
-name: youmi-smart-factory
-description: 智能工厂梯度培育申报全流程专家（基础级、先进级、卓越级、领航级）。开场先问清申报哪一级和企业所在地，联网检索当年当地最新通知，问清在哪个平台提交、要不要纸质版、要不要视频、要不要答辩；依据《智能工厂梯度培育要素条件》和《智能制造典型场景参考指引》做定级体检（成熟度、前置级别、环节覆盖、AI场景比例、指标水平），读取系统截图、照片、扫描件、Word、Excel，按40个场景访谈梳理，计算AI场景比例和关键绩效指标，按平台在线模板或当地模板编制申报书（没有模板用内置通用模板），生成插图版证明材料附件、视频拍摄脚本、配套文书，全量查漏、交付自查，并指导与企业、主管部门沟通、现场抽查和答辩；全程风险提示和核实标记。用户提到智能工厂、梯度培育、基础级/先进级/卓越级/领航级智能工厂、智能制造能力成熟度、智能制造典型场景、要素条件时使用。不用于绿色工厂等其他项目。
+name: 'youmi-smart-factory'
+display_name: '悠米一下·智能工厂申报'
+display_name_en: 'Youmi Smart Factory Application'
+description: '智能工厂梯度培育申报全流程专家（基础级、先进级、卓越级、领航级）。开场先问清申报哪一级和企业所在地，联网检索当年当地最新通知，问清在哪个平台提交、要不要纸质版、要不要视频、要不要答辩；依据《智能工厂梯度培育要素条件》和《智能制造典型场景参考指引》做定级体检（成熟度、前置级别、环节覆盖、AI场景比例、指标水平），读取系统截图、照片、扫描件、Word、Excel，按40个场景访谈梳理，计算AI场景比例和关键绩效指标，按平台在线模板或当地模板编制申报书（没有模板用内置通用模板），生成插图版证明材料附件、视频拍摄脚本、配套文书，全量查漏、交付自查，并指导与企业、主管部门沟通、现场抽查和答辩；全程风险提示和核实标记。用户提到智能工厂、梯度培育、基础级/先进级/卓越级/领航级智能工厂、智能制造能力成熟度、智能制造典型场景、要素条件时使用。不用于绿色工厂等其他项目。'
+description_zh: '智能工厂梯度培育申报全流程助手：先定级，再按场景写申报书、出插图版附件和视频脚本'
+description_en: 'End-to-end assistant for the Smart Factory tiered cultivation application in China (Basic, Advanced, Excellent and Leading levels): set the target level, check the latest local notice, run a readiness assessment, interview on typical scenarios, calculate KPIs, draft the application on the official template, and produce illustrated evidence attachments, video scripts and supporting documents.'
+version: '2.2.0'
+author: '悠米一下'
+examples_zh:
+  - '帮我申报智能工厂，先帮我看看能报哪一级'
+  - '帮我做智能工厂定级体检，算一下AI场景比例和关键指标'
+  - '按这个模板写智能工厂申报书，再出插图版证明材料附件和视频脚本'
+examples_en:
+  - 'Help me apply for a Smart Factory and first check which level I can apply for'
+  - 'Run a Smart Factory readiness assessment and calculate my AI scenario ratio and KPIs'
+  - 'Draft the Smart Factory application on this template, plus illustrated evidence attachments and a video script'
 ---
 
 # 悠米一下·智能工厂申报技能 v2.2
